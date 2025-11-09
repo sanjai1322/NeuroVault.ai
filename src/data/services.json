@@ -1,0 +1,108 @@
+[
+  {
+    "id": "web-dev",
+    "name": "Web Development",
+    "category": "development",
+    "description": "Custom websites, web applications, and SaaS platforms built with modern technologies. Responsive, fast, and scalable solutions.",
+    "icon": "code"
+  },
+  {
+    "id": "app-dev",
+    "name": "App Development",
+    "category": "development",
+    "description": "Native and cross-platform mobile applications. From concept to deployment, we build apps that users love.",
+    "icon": "mobile"
+  },
+  {
+    "id": "saas-systems",
+    "name": "SaaS Systems",
+    "category": "development",
+    "description": "End-to-end SaaS platform development. Subscription management, user authentication, and scalable architecture.",
+    "icon": "cloud"
+  },
+  {
+    "id": "chatbots",
+    "name": "AI Chatbots",
+    "category": "ai-automation",
+    "description": "Intelligent chatbots powered by AI. Automate customer support, lead generation, and user interactions.",
+    "icon": "chat"
+  },
+  {
+    "id": "workflows",
+    "name": "AI Workflows",
+    "category": "ai-automation",
+    "description": "Automate business processes with AI-powered workflows. Save time and increase efficiency.",
+    "icon": "workflow"
+  },
+  {
+    "id": "ai-tools",
+    "name": "AI Tools",
+    "category": "ai-automation",
+    "description": "Custom AI tools and integrations. Leverage AI to solve specific business challenges.",
+    "icon": "ai"
+  },
+  {
+    "id": "ui-ux",
+    "name": "UI/UX Design",
+    "category": "design",
+    "description": "User-centered design that combines aesthetics with functionality. Beautiful interfaces that users enjoy.",
+    "icon": "design"
+  },
+  {
+    "id": "logo-design",
+    "name": "Logo Design",
+    "category": "design",
+    "description": "Memorable brand identities and logos. From concept to final deliverables across all formats.",
+    "icon": "logo"
+  },
+  {
+    "id": "posters",
+    "name": "Poster Design",
+    "category": "design",
+    "description": "Static and animated posters for marketing, events, and social media. Eye-catching designs that convert.",
+    "icon": "poster"
+  },
+  {
+    "id": "carousels",
+    "name": "Carousel Design",
+    "category": "design",
+    "description": "Engaging Instagram and social media carousel posts. Tell your story through visual narratives.",
+    "icon": "carousel"
+  },
+  {
+    "id": "video-editing",
+    "name": "Video Editing",
+    "category": "video-media",
+    "description": "Professional video editing and post-production. Cinematic reels, promos, and marketing videos.",
+    "icon": "video"
+  },
+  {
+    "id": "motion-graphics",
+    "name": "Motion Graphics",
+    "category": "video-media",
+    "description": "Dynamic motion graphics and animations. Bring your brand to life with engaging visuals.",
+    "icon": "motion"
+  },
+  {
+    "id": "tech-strategy",
+    "name": "Tech Strategy",
+    "category": "consulting",
+    "description": "Strategic technology consulting. Roadmaps, architecture planning, and technical decision-making.",
+    "icon": "strategy"
+  },
+  {
+    "id": "cloud-setup",
+    "name": "Cloud Setup",
+    "category": "consulting",
+    "description": "Cloud infrastructure setup and migration. AWS, Azure, GCP deployment and optimization.",
+    "icon": "cloud"
+  },
+  {
+    "id": "api-integration",
+    "name": "API Integration",
+    "category": "consulting",
+    "description": "Third-party API integrations and custom API development. Connect your systems seamlessly.",
+    "icon": "api"
+  }
+]
+

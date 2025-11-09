@@ -1,0 +1,49 @@
+{
+  "frontend": [
+    "React",
+    "TypeScript",
+    "Next.js",
+    "Vue.js",
+    "TailwindCSS",
+    "HTML5",
+    "CSS3",
+    "JavaScript"
+  ],
+  "backend": [
+    "Node.js",
+    "Python",
+    "Express",
+    "Firebase",
+    "PostgreSQL",
+    "MongoDB",
+    "REST APIs",
+    "GraphQL"
+  ],
+  "design": [
+    "Figma",
+    "Adobe XD",
+    "Photoshop",
+    "Illustrator",
+    "After Effects",
+    "Premiere Pro"
+  ],
+  "ai": [
+    "OpenAI API",
+    "LangChain",
+    "TensorFlow",
+    "Machine Learning",
+    "NLP",
+    "Computer Vision"
+  ],
+  "tools": [
+    "Git",
+    "Docker",
+    "AWS",
+    "Vercel",
+    "Netlify",
+    "CI/CD",
+    "Jira",
+    "Notion"
+  ]
+}
+

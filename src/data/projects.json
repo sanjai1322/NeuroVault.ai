@@ -1,0 +1,85 @@
+[
+  {
+    "id": "project-1",
+    "name": "E-Commerce Platform",
+    "description": "A modern e-commerce web application built with React and TypeScript, featuring real-time inventory and seamless checkout",
+    "category": "web",
+    "tools": ["React", "TypeScript", "TailwindCSS", "Node.js"],
+    "thumbnail": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop",
+    "liveLink": "https://example.com"
+  },
+  {
+    "id": "project-2",
+    "name": "SaaS Dashboard",
+    "description": "Comprehensive SaaS dashboard with analytics and user management",
+    "category": "web",
+    "tools": ["Next.js", "TypeScript", "PostgreSQL", "Prisma"],
+    "thumbnail": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop",
+    "liveLink": "https://example.com"
+  },
+  {
+    "id": "project-3",
+    "name": "Tech Startup Logo",
+    "description": "Modern and minimalist logo design for a tech startup",
+    "category": "logo",
+    "tools": ["Figma", "Illustrator"],
+    "thumbnail": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=800&h=600&fit=crop"
+  },
+  {
+    "id": "project-4",
+    "name": "Brand Identity Package",
+    "description": "Complete brand identity design including logo, color palette, and typography",
+    "category": "logo",
+    "tools": ["Figma", "Illustrator", "Photoshop"],
+    "thumbnail": "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=800&h=600&fit=crop"
+  },
+  {
+    "id": "project-5",
+    "name": "Music Festival Poster",
+    "description": "Vibrant and dynamic poster design for a music festival",
+    "category": "poster",
+    "tools": ["After Effects", "Photoshop", "Illustrator"],
+    "thumbnail": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800&h=600&fit=crop"
+  },
+  {
+    "id": "project-6",
+    "name": "Product Launch Poster",
+    "description": "Eye-catching poster design for product launch campaign",
+    "category": "poster",
+    "tools": ["Photoshop", "Illustrator"],
+    "thumbnail": "https://images.unsplash.com/photo-1558655146-364adaf1fcc9?w=800&h=600&fit=crop"
+  },
+  {
+    "id": "project-7",
+    "name": "Social Media Carousel",
+    "description": "Engaging Instagram carousel post with interactive storytelling",
+    "category": "carousel",
+    "tools": ["Figma", "Canva", "Photoshop"],
+    "thumbnail": "https://images.unsplash.com/photo-1611162616305-c69b3e7f052d?w=800&h=600&fit=crop"
+  },
+  {
+    "id": "project-8",
+    "name": "Marketing Carousel",
+    "description": "Professional marketing carousel for social media campaigns",
+    "category": "carousel",
+    "tools": ["Figma", "Illustrator"],
+    "thumbnail": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&h=600&fit=crop"
+  },
+  {
+    "id": "project-9",
+    "name": "Product Promo Video",
+    "description": "Cinematic product promotion video with motion graphics",
+    "category": "video",
+    "tools": ["Premiere Pro", "After Effects", "Cinema 4D"],
+    "thumbnail": "https://images.unsplash.com/photo-1533750516457-a7f992034fec?w=800&h=600&fit=crop"
+  },
+  {
+    "id": "project-10",
+    "name": "Brand Story Video",
+    "description": "Emotional brand story video with stunning visuals",
+    "category": "video",
+    "tools": ["Premiere Pro", "After Effects", "DaVinci Resolve"],
+    "thumbnail": "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=800&h=600&fit=crop"
+  }
+]
+

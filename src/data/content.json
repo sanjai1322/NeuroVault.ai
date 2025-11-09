@@ -1,0 +1,27 @@
+{
+  "hero": {
+    "tagline": "Built by Code. Powered by AI.",
+    "intro": "We transform ideas into digital experiences. From web development to AI automation, design to consulting—we deliver solutions that drive results.",
+    "ctaPrimary": "View Our Work",
+    "ctaSecondary": "Get in Touch"
+  },
+  "about": {
+    "brandStory": "NeuroVault is a creative technology studio specializing in web development, AI automation, and digital design. We combine technical expertise with creative vision to build solutions that matter.",
+    "founderIntro": "Founded with a passion for innovation, NeuroVault brings together years of experience in software development, AI technologies, and creative design. We're committed to delivering excellence in every project."
+  },
+  "contact": {
+    "email": "hello@neurovault.ai",
+    "socialLinks": {
+      "instagram": "https://instagram.com/neurovault",
+      "linkedin": "https://linkedin.com/company/neurovault",
+      "github": "https://github.com/neurovault",
+      "youtube": "https://youtube.com/@neurovault"
+    }
+  },
+  "meta": {
+    "title": "NeuroVault - Built by Code. Powered by AI.",
+    "description": "Professional web development, AI automation, design, and consulting services. Transform your ideas into digital experiences.",
+    "tagline": "Built by Code. Powered by AI."
+  }
+}
+
